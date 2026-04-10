@@ -20,8 +20,8 @@ Java & Spring Boot developer · Building & learning
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=spring-boot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=flat&logo=spring&logoColor=white)
 ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=spring&logoColor=white)
-![Spring JDBC](https://img.shields.io/badge/Servlets%2FJSP%2FJDBC-007396?style=flat&logo=java&logoColor=white)
-![Spring Data JPA And JDBC](https://img.shields.io/badge/Servlets%2FJSP%2FJDBC-007396?style=flat&logo=java&logoColor=white)
+![Spring JDBC](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=spring&logoColor=white)
+![Spring Data JPA And JDBC](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat&logo=spring&logoColor=white)
 ![Servlets](https://img.shields.io/badge/Servlets%2FJSP%2FJDBC-007396?style=flat&logo=java&logoColor=white)
 
 ## 🗄 Databases
