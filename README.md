@@ -36,7 +36,7 @@ public class SamarthToge {
     private final String role     = "Computer Engineering Student @ VIT Pune";
     private final double cgpa     = 8.90;
     private final String goal     = "Java Developer Internship";
-    private final int    dsa      = 350; // problems solved
+    private final int    dsa      = 400; // problems solved
 
     private final String[] expertise = {
         "Spring Boot 3", "Spring Security", "Spring Data JPA",
