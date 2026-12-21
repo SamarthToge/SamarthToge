@@ -1,8 +1,8 @@
 # Hi, I'm Samarth Toge
 
-**Computer Engineering @ VIT Pune** · Java Backend & Full-Stack Developer · System Design & Agentic AI
+**Computer Engineering Student @ VIT Pune** · Java Backend & Full-Stack Developer · System Design & Agentic AI
 
-I build web applications and backend systems from first principles — starting from **Core Java, Servlets, JSP, and JDBC** up through **Spring & Spring Boot**, paired with **React + Tailwind CSS**, **MySQL / PostgreSQL / MongoDB**, **System Design**, and **Agentic AI** workflows.
+I build backend systems from first principles — starting from **Core Java, Servlets, JSP, and JDBC** up through the **Spring & Spring Boot ecosystem**, paired with **React + Tailwind CSS**, **MySQL / PostgreSQL / MongoDB**, **Data Structures & Algorithms**, **System Design**, **Deployment**, and **Agentic AI**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-samarthtoge-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/samarthtoge/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-SamarthToge-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/SamarthToge/)
@@ -11,34 +11,72 @@ I build web applications and backend systems from first principles — starting 
 
 ---
 
-## Core Engineering Strengths
+## Core Engineering Focus
 
-- **Backend From First Principles:** Core Java, OOP & Concurrency, **JSP, Servlets, JDBC**, Spring Framework (Core, MVC, Security, AOP, Validation, Data JPA, JDBC, WebSocket), Hibernate ORM, and Spring Boot REST APIs.
-- **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js, Tailwind CSS.
-- **Databases:** MySQL (relational schema design, stored procedures, indexing), PostgreSQL, MongoDB.
-- **DSA & System Design:** Problem solving focused on **Graphs, Dynamic Programming, and Trees** ([LeetCode Profile](https://leetcode.com/u/SamarthToge/)), paired with LLD/HLD patterns (JWT + refresh-token rotation, RBAC, outbox sync, idempotency, locking).
-- **Deployment & Agentic AI:** Cloud & containerized deployments (GitHub Actions, Vercel, Docker) and **Agentic AI** workflows (tool-augmented LLM pipelines and AI-assisted automation).
+- **Backend From First Principles:** Core Java, OOP & Concurrency, **JSP, Servlets, JDBC**, and deep hands-on proficiency across the **Spring & Spring Boot** ecosystem.
+- **DSA & Problem Solving:** Consistent practice across Arrays, Strings, Linked Lists, Stacks & Queues, **Trees, Graphs, Dynamic Programming**, Recursion & Backtracking ([LeetCode Profile](https://leetcode.com/u/SamarthToge/)).
+- **System Design (HLD & LLD):** Relational & NoSQL data modeling, authentication & token rotation, RBAC, concurrency/idempotency, outbox sync, and scalable API contracts.
+- **Frontend & Deployment:** Responsive UIs with **HTML, CSS, JavaScript, React, Tailwind CSS** and cloud/containerized deployments (**Docker, AWS EC2/RDS, GitHub Actions, Vercel**).
+- **Agentic AI:** Designing tool-augmented LLM agents and automated multi-step AI workflows.
+
+---
+
+## Tech Stack
+
+### Backend & Spring Ecosystem
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Spring Core](https://img.shields.io/badge/Spring_Core-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Web](https://img.shields.io/badge/Spring_Web-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=spring-security&logoColor=white)
+![Spring AOP](https://img.shields.io/badge/Spring_AOP-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Validation](https://img.shields.io/badge/Spring_Validation-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring WebSocket](https://img.shields.io/badge/Spring_WebSocket-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring JDBC](https://img.shields.io/badge/Spring_JDBC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Data](https://img.shields.io/badge/Spring_Data-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate_ORM-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-005C97?style=for-the-badge&logo=openjdk&logoColor=white)
+![HATEOAS](https://img.shields.io/badge/HATEOAS-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Servlets](https://img.shields.io/badge/Servlets-59666C?style=for-the-badge&logo=openjdk&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP-59666C?style=for-the-badge&logo=openjdk&logoColor=white)
+![JDBC](https://img.shields.io/badge/JDBC-59666C?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Frontend & Web
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React.js-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge&logo=thymeleaf&logoColor=white)
+
+### Databases & ORM
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![H2](https://img.shields.io/badge/H2_Database-1021FF?style=for-the-badge&logoColor=white)
+
+### Security, Deployment & Tooling
+![BCrypt](https://img.shields.io/badge/BCrypt-e94560?style=for-the-badge&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
+![CSRF](https://img.shields.io/badge/CSRF_Protection-FF6B6B?style=for-the-badge&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS_EC2%2FRDS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+![Actuator](https://img.shields.io/badge/Spring_Boot_Actuator-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![Logback](https://img.shields.io/badge/SLF4J%2FLogback-grey?style=for-the-badge&logoColor=white)
 
 ---
 
 ## Featured Projects
 
-| Project | Stack | System Design & Engineering Highlights |
+| Project | Stack | Engineering & System Design Highlights |
 | :--- | :--- | :--- |
-| **[PayCore](https://github.com/SamarthToge/PayCore)** | `Core Java` · `Spring Boot` · `Spring Security` · `MySQL` · `React` | Fintech personal finance & closed-loop wallet architecture. Features a decoupled Auth Server with short-lived JWTs, `HttpOnly` cookies, and JTI-tracked refresh-token rotation alongside full PRD, ERD, and REST API specs (`docs/`). |
-| **[EduCore](https://github.com/SamarthToge/EduCore)** | `Java` · `Spring Boot` · `Spring Security` · `Spring JDBC` · `JPA` · `MySQL` | Multi-module School Management System enforcing 6-role RBAC (`ADMIN` to `STUDENT`), combining Spring Data JPA auditing with Spring JDBC `RowMapper` queries and custom Bean Validation annotations. |
-| **[CollabBoard](https://github.com/SamarthToge/CollabBoard)** | `Java` · `Spring Boot` · `Spring Security` · `WebSocket` · `React` · `MySQL` | Collaborative task-board backend & auth foundation built with layered Spring Boot services (`Controller -> Service -> Repository`), WebSocket support, and upfront ERD/API design (`Planning/Plane.md`). |
-| **[Fund_Flow_System](https://github.com/SamarthToge/Fund_Flow_System)** | `React` · `Tailwind CSS` · `JavaScript` · `MySQL` | Fund allocation, milestone tracking, and fraud-risk dashboard backed by a 9-table MySQL schema, stored procedures (`TransferFunds`, `AuthenticateUser`), and relational audit views. |
-| **[ShopOS](https://shopos-sigma-blush.vercel.app)** | `React` · `Tailwind CSS` · `PostgreSQL` · `System Design` · `AI` | *(Deployed SaaS · Private source)* Offline-first retail POS & inventory platform engineered with integer-paise financial math, ACID outbox cloud sync, idempotency keys, and AI demand insights. |
-
----
-
-## Technical Stack
-
-| Domain | Technologies |
-| :--- | :--- |
-| **DSA & Core CS** | Graphs · Dynamic Programming · Trees · System Design (HLD / LLD) · OOP · DBMS · OS & CN |
-| **Backend** | Core Java · JSP · Servlets · JDBC · Spring Framework · Spring Boot · Spring Security · Hibernate / JPA |
-| **Frontend** | HTML5 · CSS3 · JavaScript · React.js · Tailwind CSS · Thymeleaf |
-| **Databases** | MySQL · PostgreSQL · MongoDB |
-| **Deployment & AI** | Docker · Git · GitHub Actions · Vercel · Agentic AI & LLM Workflow Integration |
+| **[PayCore](https://github.com/SamarthToge/PayCore)** | `Java` · `Spring Boot` · `Spring Security` · `MySQL` · `React` | Fintech personal finance & closed-loop wallet architecture. Includes a decoupled Spring Boot Auth Server with JWT access tokens, `HttpOnly` cookies, and JTI refresh-token rotation alongside PRD, ERD, and REST specs (`docs/`). |
+| **[EduCore](https://github.com/SamarthToge/EduCore)** | `Java` · `Spring Boot` · `Spring Security` · `Spring JDBC` · `JPA` · `MySQL` | Role-based School Management System enforcing 6-role RBAC (`ADMIN` to `STUDENT`), combining Spring Data JPA auditing with Spring JDBC `RowMapper` queries and custom Bean Validation annotations. |
+| **[CollabBoard](https://github.com/SamarthToge/CollabBoard)** | `Java` · `Spring Boot` · `Spring Security` · `WebSocket` · `React` · `MySQL` | Layered Spring Boot task-board backend & auth foundation (`Controller -> Service -> Repository`) with WebSocket support and upfront ERD/API blueprint (`Planning/Plane.md`). |
+| **[Fund_Flow_System](https://github.com/SamarthToge/Fund_Flow_System)** | `React` · `Tailwind CSS` · `JavaScript` · `MySQL` | Multi-entity fund allocation, milestone tracking, and fraud-risk monitoring dashboard backed by a 9-table MySQL schema, stored procedures (`TransferFunds`, `AuthenticateUser`), and relational audit views. |
+| **[ShopOS](https://shopos-sigma-blush.vercel.app)** | `React` · `Tailwind CSS` · `PostgreSQL` · `System Design` · `AI` | *(Deployed SaaS · Private source)* Offline-first retail POS & analytics suite engineered with integer-paise financial math, transactional outbox cloud sync, idempotency keys, and AI demand forecasting. |
