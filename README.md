@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Clean Slate-Blue Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0f2942&height=175&section=header&text=Samarth%20Toge&fontSize=54&fontColor=58a6ff&fontAlignY=38&desc=Java%20Backend%20%26%20Full-Stack%20Engineer%20%7C%20Backend%20From%20First%20Principles&descAlignY=60&descColor=c9d1d9&animation=fadeIn"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:0f2942&height=175&section=header&text=Samarth%20Toge&fontSize=54&fontColor=58a6ff&fontAlignY=38&desc=Java%20Backend%20%C2%B7%20Full-Stack%20Engineer%20%7C%20Backend%20From%20First%20Principles&descAlignY=60&animation=fadeIn"/>
 
 <!-- Typing Tagline -->
 <a href="https://github.com/SamarthToge">
