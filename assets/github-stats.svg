@@ -6,13 +6,13 @@
 
   <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13">
     <text x="24" y="64" fill="#8b949e">Total Contributions (1y):</text>
-    <text x="304" y="64" text-anchor="end" fill="#e6edf3" font-weight="700">299</text>
+    <text x="304" y="64" text-anchor="end" fill="#e6edf3" font-weight="700">300</text>
 
     <text x="24" y="88" fill="#8b949e">Total Stars Earned:</text>
-    <text x="304" y="88" text-anchor="end" fill="#e6edf3" font-weight="700">12</text>
+    <text x="304" y="88" text-anchor="end" fill="#e6edf3" font-weight="700">9</text>
 
     <text x="24" y="112" fill="#8b949e">Owned Repositories:</text>
-    <text x="304" y="112" text-anchor="end" fill="#e6edf3" font-weight="700">8</text>
+    <text x="304" y="112" text-anchor="end" fill="#e6edf3" font-weight="700">5</text>
 
     <text x="24" y="136" fill="#8b949e">Pull Requests:</text>
     <text x="304" y="136" text-anchor="end" fill="#e6edf3" font-weight="700">7</text>
@@ -31,11 +31,11 @@
   
     <circle cx="356" cy="80" r="5" fill="#58a6ff"/>
     <text x="368" y="84" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Public Commits</text>
-    <text x="646" y="84" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">117 <tspan fill="#8b949e" font-weight="400">(39.9%)</tspan></text>
+    <text x="646" y="84" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">118 <tspan fill="#8b949e" font-weight="400">(40.1%)</tspan></text>
   
     <circle cx="356" cy="104" r="5" fill="#3fb950"/>
     <text x="368" y="108" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Private Contributions</text>
-    <text x="646" y="108" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">154 <tspan fill="#8b949e" font-weight="400">(52.6%)</tspan></text>
+    <text x="646" y="108" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">154 <tspan fill="#8b949e" font-weight="400">(52.4%)</tspan></text>
   
     <circle cx="356" cy="128" r="5" fill="#a371f7"/>
     <text x="368" y="132" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Pull Requests</text>
