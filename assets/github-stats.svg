@@ -6,13 +6,13 @@
 
   <g font-family="'Segoe UI', Ubuntu, Sans-Serif" font-size="13">
     <text x="24" y="64" fill="#8b949e">Total Contributions (1y):</text>
-    <text x="304" y="64" text-anchor="end" fill="#e6edf3" font-weight="700">314</text>
+    <text x="304" y="64" text-anchor="end" fill="#e6edf3" font-weight="700">299</text>
 
     <text x="24" y="88" fill="#8b949e">Total Stars Earned:</text>
-    <text x="304" y="88" text-anchor="end" fill="#e6edf3" font-weight="700">18</text>
+    <text x="304" y="88" text-anchor="end" fill="#e6edf3" font-weight="700">12</text>
 
     <text x="24" y="112" fill="#8b949e">Owned Repositories:</text>
-    <text x="304" y="112" text-anchor="end" fill="#e6edf3" font-weight="700">11</text>
+    <text x="304" y="112" text-anchor="end" fill="#e6edf3" font-weight="700">8</text>
 
     <text x="24" y="136" fill="#8b949e">Pull Requests:</text>
     <text x="304" y="136" text-anchor="end" fill="#e6edf3" font-weight="700">7</text>
@@ -25,24 +25,24 @@
     <rect x="0" y="0" width="290" height="10" rx="5"/>
   </clipPath>
   <g transform="translate(350, 50)" clip-path="url(#contrib-bar-clip)">
-    <rect x="0" y="0" width="123" height="10" fill="#58a6ff"/><rect x="123" y="0" width="146" height="10" fill="#3fb950"/><rect x="269" y="0" width="7" height="10" fill="#a371f7"/><rect x="276" y="0" width="14" height="10" fill="#f78166"/>
+    <rect x="0" y="0" width="116" height="10" fill="#58a6ff"/><rect x="116" y="0" width="152" height="10" fill="#3fb950"/><rect x="268" y="0" width="7" height="10" fill="#a371f7"/><rect x="275" y="0" width="15" height="10" fill="#f78166"/>
   </g>
 
   
     <circle cx="356" cy="80" r="5" fill="#58a6ff"/>
     <text x="368" y="84" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Public Commits</text>
-    <text x="646" y="84" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">130 <tspan fill="#8b949e" font-weight="400">(42.5%)</tspan></text>
+    <text x="646" y="84" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">117 <tspan fill="#8b949e" font-weight="400">(39.9%)</tspan></text>
   
     <circle cx="356" cy="104" r="5" fill="#3fb950"/>
     <text x="368" y="108" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Private Contributions</text>
-    <text x="646" y="108" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">154 <tspan fill="#8b949e" font-weight="400">(50.3%)</tspan></text>
+    <text x="646" y="108" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">154 <tspan fill="#8b949e" font-weight="400">(52.6%)</tspan></text>
   
     <circle cx="356" cy="128" r="5" fill="#a371f7"/>
     <text x="368" y="132" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Pull Requests</text>
-    <text x="646" y="132" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">7 <tspan fill="#8b949e" font-weight="400">(2.3%)</tspan></text>
+    <text x="646" y="132" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">7 <tspan fill="#8b949e" font-weight="400">(2.4%)</tspan></text>
   
     <circle cx="356" cy="152" r="5" fill="#f78166"/>
     <text x="368" y="156" fill="#c9d1d9" font-size="12.5" font-family="'Segoe UI', Ubuntu, Sans-Serif">Issues Opened</text>
-    <text x="646" y="156" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">15 <tspan fill="#8b949e" font-weight="400">(4.9%)</tspan></text>
+    <text x="646" y="156" text-anchor="end" fill="#e6edf3" font-size="12.5" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">15 <tspan fill="#8b949e" font-weight="400">(5.1%)</tspan></text>
   
 </svg>

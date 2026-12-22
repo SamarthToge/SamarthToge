@@ -44,11 +44,11 @@ flowchart LR
 
 | Project | Stack | Engineering & System Design Highlights |
 | :--- | :--- | :--- |
-| **[PayCore](https://github.com/SamarthToge/PayCore)** | `Java` · `Spring Boot` · `Spring Security` · `MySQL` · `React` | Fintech personal finance & closed-loop wallet architecture. Includes a decoupled Auth Server with short-lived JWTs, `HttpOnly` cookies, and JTI refresh-token rotation alongside PRD, ERD, and REST specs (`docs/`). |
-| **[EduCore](https://github.com/SamarthToge/EduCore)** | `Java` · `Spring Boot` · `Spring Security` · `Spring JDBC` · `JPA` · `MySQL` | Role-based School Management System enforcing 6-role RBAC (`ADMIN` to `STUDENT`), combining Spring Data JPA auditing with Spring JDBC `RowMapper` queries and custom Bean Validation annotations. |
-| **[CollabBoard](https://github.com/SamarthToge/CollabBoard)** | `Java` · `Spring Boot` · `Spring Security` · `WebSocket` · `React` · `MySQL` | Layered Spring Boot task-board backend & auth foundation (`Controller -> Service -> Repository`) with WebSocket support and upfront ERD/API blueprint (`Planning/Plane.md`). |
-| **[Fund_Flow_System](https://github.com/SamarthToge/Fund_Flow_System)** | `React` · `Tailwind CSS` · `JavaScript` · `MySQL` | Multi-entity fund allocation, milestone tracking, and fraud-risk monitoring dashboard backed by a 9-table MySQL schema, stored procedures (`TransferFunds`, `AuthenticateUser`), and relational audit views. |
+| **[PayCore](https://github.com/SamarthToge/PayCore)** | `Java 21` · `Spring Boot` · `Spring Security` · `MySQL` · `React` | Fintech personal finance & closed-loop wallet architecture. Combines a decoupled Auth Server (JWT + `HttpOnly` cookies + JTI refresh-token rotation) with integer-paise Phase 1 JPA domain models, repositories, and PRD/ERD/REST specs (`docs/`). |
+| **[EduCore](https://github.com/SamarthToge/EduCore)** | `Java 17` · `Spring Boot` · `Spring Security` · `Spring JDBC` · `JPA` · `MySQL` | Role-based School Management System enforcing 6-role RBAC (`ADMIN` to `STUDENT`), combining Spring Data JPA auditing with Spring JDBC `RowMapper` queries and custom Bean Validation annotations. |
 | **[ShopOS](https://shopos-sigma-blush.vercel.app)** | `React` · `Tailwind CSS` · `PostgreSQL` · `System Design` · `AI` | *(Deployed SaaS · Private source)* Offline-first retail POS & analytics suite engineered with integer-paise financial math, transactional outbox cloud sync, idempotency keys, and AI demand forecasting. |
+
+> *Currently building out **PayCore** (Phase 1/2 ledger, Redis caching/rate limiting, Docker & CI), followed by a dedicated **Backend From First Principles** service and a full-stack **Agentic AI + MongoDB** project.*
 
 ---
 
